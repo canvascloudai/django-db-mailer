@@ -4,11 +4,11 @@ kind: Deployment
 metadata:
   name: dbmail-web
 spec:
-  replicas: 3
+  replicas: 4
 ---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: dbmail-worker
 spec:
-  replicas: 3
+  replicas: 4
